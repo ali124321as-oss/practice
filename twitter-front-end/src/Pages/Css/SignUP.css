@@ -1,0 +1,41 @@
+/* Signup container scrollable area */
+.signup-box {
+  max-height: 85vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+
+  /* Add space inside the container */
+  padding: 10px;          /* space for content */
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar */
+.signup-box::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track (background area) */
+.signup-box::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 10px;
+
+  /*  Add space from top & bottom (Y-axis) */
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Thumb (the draggable handle) */
+.signup-box::-webkit-scrollbar-thumb {
+  background-color: #4f5255;
+  border-radius: 10px;
+
+  /*  Add space from left & right (X-axis) */
+  border: 2px solid transparent; /* visually adds horizontal spacing */
+  background-clip: content-box;
+}
+
+/* Hover effect */
+.signup-box::-webkit-scrollbar-thumb:hover {
+  background-color: #cacfd3;
+}
